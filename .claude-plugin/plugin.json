@@ -1,7 +1,9 @@
 {
   "name": "talkonpoint",
   "displayName": "TalkOnPoint",
-  "version": "1.1.0",
+  "version": "1.1.1",
+  "icon": "./icon.png",
+  "privacyPolicyUrl": "https://talkonpoint.app/legal/privacy",
   "description": "Summarize YouTube videos and podcasts, jump to key moments, search saved analyses and follow channels in TalkOnPoint.",
   "author": {
     "name": "Kelly Media",
