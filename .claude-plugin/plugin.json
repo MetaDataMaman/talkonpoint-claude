@@ -1,5 +1,6 @@
 {
   "name": "talkonpoint",
+  "displayName": "TalkOnPoint",
   "version": "1.0.0",
   "description": "Find video and podcast insights, explore saved analyses, and follow YouTube channels with TalkOnPoint.",
   "author": {
@@ -7,5 +8,7 @@
     "url": "https://talkonpoint.app"
   },
   "homepage": "https://talkonpoint.app",
+  "repository": "https://github.com/MetaDataMaman/talkonpoint-claude",
+  "keywords": ["youtube", "podcasts", "video-analysis", "summaries", "timestamps"],
   "license": "Proprietary"
 }
