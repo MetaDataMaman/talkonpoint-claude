@@ -1,0 +1,11 @@
+{
+  "name": "talkonpoint",
+  "version": "1.0.0",
+  "description": "Find video and podcast insights, explore saved analyses, and follow YouTube channels with TalkOnPoint.",
+  "author": {
+    "name": "Kelly Media",
+    "url": "https://talkonpoint.app"
+  },
+  "homepage": "https://talkonpoint.app",
+  "license": "Proprietary"
+}

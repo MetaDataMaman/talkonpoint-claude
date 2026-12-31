@@ -1,0 +1,6 @@
+{
+  "talkonpoint": {
+    "type": "http",
+    "url": "https://control.talkonpoint.app/mcp/claude"
+  }
+}
